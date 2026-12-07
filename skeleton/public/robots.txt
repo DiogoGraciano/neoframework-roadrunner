@@ -1,6 +1,0 @@
-User-agent: *
-Disallow: /app
-Disallow: /core
-Disallow: /log
-Disallow: /sql
-Disallow: /vendor
